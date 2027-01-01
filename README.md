@@ -80,6 +80,4 @@ Put something like this in the assistant's instructions:
 python3 test_team.py
 ```
 
-## Status
-
-Status: this is a starter template, deliberately minimal. It gives you a plain working claim you can build on, so you add your own locking, reclaim and logging on top instead of inheriting mine.
+this is a starter template, deliberately minimal. It gives you a plain working claim you can build on, so you add your own locking, reclaim and logging on top instead of inheriting mine.
